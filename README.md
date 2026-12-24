@@ -51,6 +51,7 @@ This repo only holds that finished file (`index.html`). The source is in the `ad
 
 1. In `adamParable/game`, run `node tools/build.mjs`. That writes a new `adamParable/AdamParable.html`.
 2. Copy it over `index.html` in this repo, then commit and push. GitHub Pages updates in a minute or two.
+3. If the title screen changed, also run `node tools/site-images.mjs` in `adamParable/game`. It remakes the tab icon (`favicon.png`, `favicon.ico`, `apple-touch-icon.png`) and the link-preview picture (`preview.jpg`) in this repo.
 
 The site is hosted on GitHub Pages. The domain `adamparable.christmas` is registered at Namecheap and has to be renewed every year.
 
